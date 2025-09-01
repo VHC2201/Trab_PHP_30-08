@@ -1,0 +1,97 @@
+body {
+    background: #fafbfc;
+    font-family: 'Inter', 'Helvetica Neue', Arial, sans-serif;
+}
+
+.container {
+    max-width: 620px;
+    padding: 32px 24px;
+    background: #fff;
+    border-radius: 12px;
+    box-shadow: 0 2px 24px rgba(30, 34, 40, 0.04);
+    margin-top: 48px;
+    
+}
+
+h2 {
+    font-weight: 600;
+    font-size: 2rem;
+    margin-bottom: 1.5rem;
+    color: #22292f;
+    letter-spacing: -1px;
+}
+
+label.form-label {
+    font-weight: 500;
+    font-size: 1rem;
+    color: #22292f;
+    margin-bottom: 0.25rem;
+}
+
+input.form-control, 
+input[type="text"],
+input[type="email"],
+input[type="number"],
+input[type="date"] {
+    border: 1px solid #e0e4ea;
+    background: #f8fafc;
+    border-radius: 6px;
+    font-size: 1rem;
+    padding: 0.6rem 0.75rem;
+    margin-bottom: 0.5rem;
+    box-shadow: none;
+    transition: border-color 0.2s;
+    
+}
+
+input.form-control:focus {
+    border-color: #6366f1;
+    background: #fff;
+    outline: none;
+    
+}
+
+.btn-primary, .btn-success, .btn-outline-secondary, .btn-outline-danger, .btn-secondary {
+    border-radius: 6px;
+    font-weight: 500;
+    padding: 0.5rem 1.4rem;
+    transition: background 0.2s, color 0.2s, border 0.2s;
+}
+
+ul {
+    padding-left: 1.2rem;
+    margin-bottom: 0.5rem;
+}
+
+hr {
+    margin: 2rem 0 1.5rem 0;
+    border-color: #e0e4ea;
+    
+}
+
+
+.input-group {
+    margin-bottom: 0.5rem;
+}
+
+
+button:focus {
+    outline: none;
+    box-shadow: none;
+}
+
+
+.btn:hover {
+    box-shadow: 0 2px 8px rgba(99,102,241,0.08);
+}
+
+
+@media (max-width: 768px) {
+    .container {
+        padding: 16px 8px;
+        margin-top: 24px;
+    }
+    h2 {
+        font-size: 1.5rem;
+    }
+}
